@@ -1,0 +1,79 @@
+Automação de Formulário com Python
+
+
+Este projeto realiza a automação do preenchimento de formulários web utilizando dados armazenados em uma planilha Excel.
+
+A aplicação possui uma interface gráfica em Tkinter que permite selecionar um arquivo .xlsx e iniciar automaticamente o processo de cadastro em um formulário online.
+
+Tecnologias utilizadas
+
+
+Python
+
+Tkinter (interface gráfica)
+
+Selenium (automação web)
+
+Openpyxl (leitura de planilhas Excel)
+
+
+Como funciona
+
+O usuário seleciona um arquivo Excel contendo os dados.
+
+O programa lê cada linha da planilha.
+
+Para cada registro, o Selenium abre o formulário web.
+
+Os campos são preenchidos automaticamente com os dados da planilha.
+
+O formulário é enviado.
+
+O processo se repete para todas as linhas da planilha.
+
+
+Estrutura do projeto
+
+AUTO_FORMULARIO
+│
+├── main.py
+├── interface.py
+├── automacao.py
+├── cadastro.xlsx
+└── README.md
+
+
+Site utilizado para testes
+
+https://www.tutorialspoint.com/selenium/practice/text-box.php
+
+
+Como executar
+
+Instale as dependências:
+
+pip install selenium openpyxl
+
+Execute o programa:
+
+python main.py
+
+Selecione o arquivo Excel.
+
+Clique em Iniciar Automação.
+
+
+Objetivo do projeto
+
+Automação de tarefas
+
+Integração entre bibliotecas Python
+
+Leitura de arquivos Excel
+
+Automação web com Selenium
+
+Criação de interfaces com Tkinter
+
+
+Projeto desenvolvido para estudos de automação com Python.
